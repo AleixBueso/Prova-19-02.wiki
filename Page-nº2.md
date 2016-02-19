@@ -1,1 +1,0 @@
-Ei que pasa companys i amics meus!
